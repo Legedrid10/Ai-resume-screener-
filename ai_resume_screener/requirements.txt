@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+openai
+pinecone-client
+pypdf
+python-dotenv
+requests
+pandas
+numpy
+scikit-learn
